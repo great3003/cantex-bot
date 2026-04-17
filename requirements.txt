@@ -1,0 +1,2 @@
+cantex_sdk
+python-dotenv
