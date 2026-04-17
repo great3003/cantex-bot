@@ -1,2 +1,2 @@
-cantex_sdk
+git+https://github.com/caviarnine/cantex_sdk.git
 python-dotenv
